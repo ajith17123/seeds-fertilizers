@@ -1,0 +1,106 @@
+.nav-sec {
+    background-color: #0b1510;
+    border-bottom: 1px solid #163224;
+    position: sticky;
+    top: 0;
+}
+.nav-sec .navbar {
+    padding: 14px;
+}
+.nav-sec .navbar-brand {
+    color: #22c55e !important;
+    font-size: 1.4rem;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    text-transform: uppercase;
+    transition: transform 0.2s ease;
+}
+.nav-sec .navbar-brand:hover {
+    color: #4ade80 !important;
+    transform: scale(1.02);
+}
+.nav-sec .navbar-nav .nav-item {
+    margin-left: 6px;
+    margin-right: 6px;
+}
+.nav-sec .navbar-nav .nav-link {
+    color: #94a3b8 !important;
+    font-size: 0.92rem;
+    font-weight: 600;
+    padding: 8px 14px !important;
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: all 0.3s ease-in-out;
+    justify-content: center;
+}
+.nav-sec .navbar-nav .nav-link:hover {
+    color: #ffffff !important;
+}
+.nav-sec .navbar-nav .nav-link i {
+    font-size: 1.1rem;
+    color: #22c55e;
+    transition: color 0.2s ease;
+}
+.nav-sec .navbar-nav .nav-link:hover i {
+    color: #4ade80;
+}
+.nav-sec .navbar-toggler {
+    border: 1px solid #163224 !important;
+    padding: 6px 10px;
+}
+.nav-sec .navbar-toggler-icon {
+    filter: invert(1) brightness(100%);
+}
+
+.nav-sec2 {
+    background-color: #090f0c;
+    border-bottom: 1px solid rgba(22, 50, 38, 0.4);
+    padding-top: 8px;
+    padding-bottom: 8px;
+    transition: all 0.2s;
+}
+.nav-sec2 .navbar2 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+.nav-sec2 .nav-list2 {
+    width: 100%;
+}
+.nav-sec2 .navbar-nav2 {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    list-style: none;
+    padding-left: 0;
+    margin-bottom: 0;
+}
+.nav-sec2 .nav-link2 {
+    color: #64748b !important;
+    font-size: 0.88rem;
+    font-weight: 600;
+    text-decoration: none;
+    letter-spacing: 0.02em;
+    padding: 6px 12px;
+    border-radius: 4px;
+    transition: all 0.3s ease-in-out;
+}
+.nav-sec2 .nav-link2:hover {
+    color: #4ade80 !important; 
+}
+
+
+@media (max-width: 991px) {
+    .nav-sec2 {
+        display: none !important;
+    }
+}
+
+
+
+

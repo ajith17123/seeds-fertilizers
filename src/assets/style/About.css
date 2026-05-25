@@ -1,0 +1,142 @@
+.about-hero-sec, .contact-sec {
+    background-color: #0b1510; 
+}
+.about-hero-sec .about-badge, .contact-sec .about-badge {
+    background-color: rgba(34, 197, 94, 0.12);
+    color: #4ade80;
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    padding: 6px 14px;
+    border-radius: 20px;
+    border: 1px solid rgba(34, 197, 94, 0.2);
+    display: inline-block;
+    margin-bottom: 16px;
+}
+.about-hero-sec .about-main-title {
+    color: #ffffff;
+    font-weight: 800;
+    font-size: 2.2rem;
+    line-height: 1.25;
+    letter-spacing: -0.02em;
+}
+.about-hero-sec .about-desc-text {
+    color: #94a3b8;
+    font-size: 0.95rem;
+    line-height: 1.65;
+}
+.about-hero-sec .stat-num {
+    color: #22c55e;
+    font-weight: 800;
+    font-size: 1.8rem;
+    letter-spacing: -0.01em;
+}
+.about-hero-sec .stat-label {
+    color: #64748b;
+    font-size: 0.88rem;
+    font-weight: 600;
+}
+.about-hero-sec .about-visual-matrix {
+    background-color: #112219; 
+    border: 1px solid #163224;
+    padding: 30px;
+    border-radius: 16px;
+}
+.about-hero-sec .grid-badge-box {
+    background-color: #0b1510;
+    border: 1px solid rgba(22, 50, 36, 0.6);
+    padding: 24px 15px;
+    border-radius: 12px;
+    transition: all 0.25s ease-in-out;
+}
+.about-hero-sec .grid-badge-box:hover {
+    transform: translateY(-4px);
+}
+.about-hero-sec .grid-badge-box i {
+    color: #22c55e;
+    font-size: 2rem;
+    display: block;
+    margin-bottom: 8px;
+    transition: color 0.2s ease;
+}
+.about-hero-sec .grid-badge-box:hover i {
+    color: #4ade80;
+}
+.about-hero-sec .stat-title {
+    color: #ffffff;
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+    margin-bottom: 0;
+}
+.contact-sec .contact-card {
+    background-color: #112219; 
+    border: 1px solid #163224;
+    padding: 40px 30px;
+    border-radius: 16px;
+}
+.contact-sec .contact-title {
+    color: #ffffff;
+    font-weight: 800;
+    font-size: 1.6rem;
+    letter-spacing: -0.01em;
+    margin-top: 8px;
+}
+.contact-sec .auth-label {
+    color: #94a3b8;
+    font-size: 0.8rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 8px;
+}
+.contact-sec .auth-input {
+    background-color: #0b1510 !important;
+    border: 1px solid #163224 !important;
+    color: #ffffff !important;
+    font-size: 0.92rem;
+    padding: 12px 14px;
+    border-radius: 8px;
+    transition: all 0.15s ease-in-out;
+}
+.contact-sec .auth-input::placeholder {
+    color: #475569;
+    font-size: 0.88rem;
+}
+.contact-sec .btn-contact-submit {
+    background-color: #22c55e;
+    color: #0b1510;
+    font-weight: 700;
+    font-size: 0.95rem;
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    transition: all 0.2s ease-in-out;
+}
+.contact-sec .btn-contact-submit:hover {
+    background-color: #4ade80;
+    transform: translateY(-2px);
+}
+
+@media (max-width: 991px) {
+    .about-hero-sec .about-main-title {
+        font-size: 1.8rem;
+    }
+}
+
+@media (max-width: 576px) {
+    .contact-sec .contact-card {
+        padding: 30px 20px;
+    }
+    .contact-sec .contact-title {
+        font-size: 1.35rem;
+    }
+}
+
+
+
+
+
+
+
